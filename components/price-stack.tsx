@@ -1,3 +1,4 @@
+import { GraderMark } from "@/components/grader-mark";
 import { formatGradeUsd, formatUsd } from "@/lib/format";
 
 type PriceStackProps = {
@@ -15,11 +16,25 @@ export function PriceStack({ raw, psa10, bgsBlack, compact = false }: PriceStack
         <dd>{formatUsd(raw)}</dd>
       </div>
       <div>
-        <dt>PSA 10</dt>
+        <dt>
+          {compact ? "PSA 10" : (
+            <>
+              <GraderMark grader="PSA" />
+              PSA 10
+            </>
+          )}
+        </dt>
         <dd>{formatGradeUsd(psa10)}</dd>
       </div>
       <div>
-        <dt>BGS BL</dt>
+        <dt>
+          {compact ? "BGS BL" : (
+            <>
+              <GraderMark grader="BGS" />
+              BGS BL
+            </>
+          )}
+        </dt>
         <dd>{formatGradeUsd(bgsBlack)}</dd>
       </div>
     </dl>

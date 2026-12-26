@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { SetMenu } from "@/components/set-menu";
 import { ThemeToggle } from "@/components/theme-toggle";
 import { getSets } from "@/lib/catalog";
 
@@ -15,13 +16,7 @@ export async function SiteHeader() {
             <small>labeldetail.com</small>
           </span>
         </Link>
-        <nav className="set-nav" aria-label="Pokemon sets">
-          {sets.map((set) => (
-            <Link key={set.slug} href={`/sets/${set.slug}`}>
-              {set.name}
-            </Link>
-          ))}
-        </nav>
+        <SetMenu sets={sets} />
         <ThemeToggle />
       </div>
     </header>

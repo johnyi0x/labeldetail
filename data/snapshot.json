@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-26T05:32:07.098Z",
+  "generatedAt": "2026-12-26T19:05:57.267Z",
   "tcgcsvUpdatedAt": "2026-12-25T20:05:55+0000",
   "currency": "USD",
   "notes": {
@@ -69,7 +69,7 @@
       "prices": {
         "raw": 9.18,
         "psa10": 94.41,
-        "bgsBlack": null
+        "bgsBlack": 445
       },
       "sources": {
         "tcgplayerMarket": 8.86,
@@ -79,7 +79,8 @@
         "psa10Sales": 15,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -221,6 +222,39 @@
             "date": "2026-12-16",
             "usd": 50
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 445,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 445,
+          "high": 445,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "10",
+          "median": 89,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 89,
+          "high": 89,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 57,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 57,
+          "high": 57,
+          "newestSale": null
         }
       ],
       "population": {
@@ -246,7 +280,7 @@
       "prices": {
         "raw": 13.11,
         "psa10": 122.5,
-        "bgsBlack": null
+        "bgsBlack": 4050
       },
       "sources": {
         "tcgplayerMarket": 12.72,
@@ -256,7 +290,8 @@
         "psa10Sales": 33,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -398,6 +433,28 @@
             "date": "2026-12-03",
             "usd": 29.99
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 4050,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 4050,
+          "high": 4050,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 68,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 68,
+          "high": 68,
+          "newestSale": null
         }
       ],
       "population": {
@@ -433,7 +490,8 @@
         "psa10Sales": 63,
         "psa10WindowDays": 14,
         "bgsBlackSales": 1,
-        "bgsBlackBasis": "last"
+        "bgsBlackBasis": "last",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -701,6 +759,17 @@
             "date": "2026-11-30",
             "usd": 37
           }
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 122,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 122,
+          "high": 122,
+          "newestSale": null
         }
       ],
       "population": {
@@ -726,7 +795,7 @@
       "prices": {
         "raw": 34.51,
         "psa10": 220,
-        "bgsBlack": null
+        "bgsBlack": 1859
       },
       "sources": {
         "tcgplayerMarket": 32.02,
@@ -736,7 +805,8 @@
         "psa10Sales": 96,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -962,6 +1032,28 @@
             "date": "2026-12-11",
             "usd": 40
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 1859,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 1859,
+          "high": 1859,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 134,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 134,
+          "high": 134,
+          "newestSale": null
         }
       ],
       "population": {
@@ -987,7 +1079,7 @@
       "prices": {
         "raw": 33.31,
         "psa10": 176.76,
-        "bgsBlack": null
+        "bgsBlack": 1750
       },
       "sources": {
         "tcgplayerMarket": 29.26,
@@ -997,7 +1089,8 @@
         "psa10Sales": 57,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -1223,6 +1316,28 @@
             "date": "2026-12-11",
             "usd": 44.99
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 1750,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 1750,
+          "high": 1750,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 99,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 99,
+          "high": 99,
+          "newestSale": null
         }
       ],
       "population": {
@@ -1248,7 +1363,7 @@
       "prices": {
         "raw": 61.26,
         "psa10": 295,
-        "bgsBlack": null
+        "bgsBlack": 2295
       },
       "sources": {
         "tcgplayerMarket": 55.65,
@@ -1258,7 +1373,8 @@
         "psa10Sales": 62,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -1484,6 +1600,28 @@
             "date": "2026-12-18",
             "usd": 97
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 2295,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 2295,
+          "high": 2295,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 170,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 170,
+          "high": 170,
+          "newestSale": null
         }
       ],
       "population": {
@@ -1519,7 +1657,8 @@
         "psa10Sales": 51,
         "psa10WindowDays": 14,
         "bgsBlackSales": 1,
-        "bgsBlackBasis": "last"
+        "bgsBlackBasis": "last",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -1731,6 +1870,17 @@
             "date": "2026-12-07",
             "usd": 65
           }
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 87,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 87,
+          "high": 87,
+          "newestSale": null
         }
       ],
       "population": {
@@ -1756,7 +1906,7 @@
       "prices": {
         "raw": 45.08,
         "psa10": 300,
-        "bgsBlack": null
+        "bgsBlack": 7012.5
       },
       "sources": {
         "tcgplayerMarket": 40.12,
@@ -1766,7 +1916,8 @@
         "psa10Sales": 61,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -2020,6 +2171,28 @@
             "date": "2026-12-18",
             "usd": 55
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 7012.5,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 7012.5,
+          "high": 7012.5,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 167,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 167,
+          "high": 167,
+          "newestSale": null
         }
       ],
       "population": {
@@ -2055,7 +2228,8 @@
         "psa10Sales": 69,
         "psa10WindowDays": 14,
         "bgsBlackSales": 3,
-        "bgsBlackBasis": "median"
+        "bgsBlackBasis": "median",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -2295,6 +2469,17 @@
             "date": "2026-10-08",
             "usd": 145
           }
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 95,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 95,
+          "high": 95,
+          "newestSale": null
         }
       ],
       "population": {
@@ -2320,7 +2505,7 @@
       "prices": {
         "raw": 9.76,
         "psa10": 118.75,
-        "bgsBlack": null
+        "bgsBlack": 763
       },
       "sources": {
         "tcgplayerMarket": 9.52,
@@ -2330,7 +2515,8 @@
         "psa10Sales": 20,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -2472,6 +2658,39 @@
             "date": "2026-12-17",
             "usd": 850
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 763,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 763,
+          "high": 763,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 74,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 74,
+          "high": 74,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 35,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 35,
+          "high": 35,
+          "newestSale": null
         }
       ],
       "population": {
@@ -2497,7 +2716,7 @@
       "prices": {
         "raw": 21.31,
         "psa10": 153,
-        "bgsBlack": null
+        "bgsBlack": 1400
       },
       "sources": {
         "tcgplayerMarket": 20.62,
@@ -2507,7 +2726,8 @@
         "psa10Sales": 86,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -2733,6 +2953,28 @@
             "date": "2026-12-10",
             "usd": 60
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 1400,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 1400,
+          "high": 1400,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 92,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 92,
+          "high": 92,
+          "newestSale": null
         }
       ],
       "population": {
@@ -2758,7 +3000,7 @@
       "prices": {
         "raw": 27.68,
         "psa10": 190,
-        "bgsBlack": null
+        "bgsBlack": 2329
       },
       "sources": {
         "tcgplayerMarket": 26.36,
@@ -2768,7 +3010,8 @@
         "psa10Sales": 113,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -2994,6 +3237,28 @@
             "date": "2026-11-24",
             "usd": 31
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 2329,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 2329,
+          "high": 2329,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 107,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 107,
+          "high": 107,
+          "newestSale": null
         }
       ],
       "population": {
@@ -3053,6 +3318,94 @@
           "basis": "pricecharting",
           "low": 33250,
           "high": 33250,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "Pristine 10",
+          "median": 4996.88,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 4996.88,
+          "high": 4996.88,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "10",
+          "median": 6650,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 6650,
+          "high": 6650,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "10",
+          "median": 4050,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 4050,
+          "high": 4050,
+          "newestSale": null
+        },
+        {
+          "grader": "TAG",
+          "grade": "10",
+          "median": 5921.41,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 5921.41,
+          "high": 5921.41,
+          "newestSale": null
+        },
+        {
+          "grader": "ACE",
+          "grade": "10",
+          "median": 4352.08,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 4352.08,
+          "high": 4352.08,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 3855,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 3855,
+          "high": 3855,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 5350,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 5350,
+          "high": 5350,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "9",
+          "median": 3150,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 3150,
+          "high": 3150,
           "newestSale": null
         }
       ],
@@ -3114,6 +3467,83 @@
           "low": 37500,
           "high": 37500,
           "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "Pristine 10",
+          "median": 5344.5,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 5344.5,
+          "high": 5344.5,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "10",
+          "median": 7500,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 7500,
+          "high": 7500,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "10",
+          "median": 961.38,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 961.38,
+          "high": 961.38,
+          "newestSale": null
+        },
+        {
+          "grader": "TAG",
+          "grade": "10",
+          "median": 5500,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 5500,
+          "high": 5500,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 3540,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 3540,
+          "high": 3540,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 3500,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 3500,
+          "high": 3500,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "9",
+          "median": 2900,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 2900,
+          "high": 2900,
+          "newestSale": null
         }
       ],
       "population": {
@@ -3174,6 +3604,94 @@
           "low": 163300,
           "high": 163300,
           "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "Pristine 10",
+          "median": 6358,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 6358,
+          "high": 6358,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "10",
+          "median": 7908.08,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 7908.08,
+          "high": 7908.08,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "10",
+          "median": 4550,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 4550,
+          "high": 4550,
+          "newestSale": null
+        },
+        {
+          "grader": "TAG",
+          "grade": "10",
+          "median": 5575.24,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 5575.24,
+          "high": 5575.24,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 4024,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 4024,
+          "high": 4024,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 5700,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 5700,
+          "high": 5700,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "9",
+          "median": 3452,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 3452,
+          "high": 3452,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "8",
+          "median": 3137.88,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 3137.88,
+          "high": 3137.88,
+          "newestSale": null
         }
       ],
       "population": {
@@ -3199,7 +3717,7 @@
       "prices": {
         "raw": 34.3,
         "psa10": 80,
-        "bgsBlack": null
+        "bgsBlack": 610
       },
       "sources": {
         "tcgplayerMarket": 33.99,
@@ -3209,7 +3727,8 @@
         "psa10Sales": 16,
         "psa10WindowDays": 30,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -3421,6 +3940,28 @@
             "date": "2026-05-15",
             "usd": 28.25
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 610,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 610,
+          "high": 610,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 41.51,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 41.51,
+          "high": 41.51,
+          "newestSale": null
         }
       ],
       "population": {
@@ -3446,7 +3987,7 @@
       "prices": {
         "raw": 56.14,
         "psa10": 135,
-        "bgsBlack": null
+        "bgsBlack": 1518
       },
       "sources": {
         "tcgplayerMarket": 55.36,
@@ -3456,7 +3997,8 @@
         "psa10Sales": 7,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -3724,6 +4266,28 @@
             "date": "2026-01-27",
             "usd": 56
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 1518,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 1518,
+          "high": 1518,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "8",
+          "median": 54.02,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 54.02,
+          "high": 54.02,
+          "newestSale": null
         }
       ],
       "population": {
@@ -3759,7 +4323,8 @@
         "psa10Sales": 28,
         "psa10WindowDays": 14,
         "bgsBlackSales": 3,
-        "bgsBlackBasis": "last"
+        "bgsBlackBasis": "last",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -3999,6 +4564,28 @@
             "date": "2026-11-29",
             "usd": 165
           }
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 196,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 196,
+          "high": 196,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "7",
+          "median": 130,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 130,
+          "high": 130,
+          "newestSale": null
         }
       ],
       "population": {
@@ -4024,7 +4611,7 @@
       "prices": {
         "raw": 28.52,
         "psa10": 77,
-        "bgsBlack": null
+        "bgsBlack": 763
       },
       "sources": {
         "tcgplayerMarket": 27.58,
@@ -4034,7 +4621,8 @@
         "psa10Sales": 13,
         "psa10WindowDays": 30,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -4232,6 +4820,39 @@
             "date": "2026-11-10",
             "usd": 45
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 763,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 763,
+          "high": 763,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 48,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 48,
+          "high": 48,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "8",
+          "median": 26,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 26,
+          "high": 26,
+          "newestSale": null
         }
       ],
       "population": {
@@ -4257,7 +4878,7 @@
       "prices": {
         "raw": 16.66,
         "psa10": 64.59,
-        "bgsBlack": null
+        "bgsBlack": 763
       },
       "sources": {
         "tcgplayerMarket": 15.57,
@@ -4267,7 +4888,8 @@
         "psa10Sales": 7,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -4465,6 +5087,28 @@
             "date": "2026-09-17",
             "usd": 25
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 763,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 763,
+          "high": 763,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 40,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 40,
+          "high": 40,
+          "newestSale": null
         }
       ],
       "population": {
@@ -4490,7 +5134,7 @@
       "prices": {
         "raw": 32.45,
         "psa10": 87,
-        "bgsBlack": null
+        "bgsBlack": 1543
       },
       "sources": {
         "tcgplayerMarket": 31.9,
@@ -4500,7 +5144,8 @@
         "psa10Sales": 5,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -4726,6 +5371,39 @@
             "date": "2026-11-18",
             "usd": 39.99
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 1543,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 1543,
+          "high": 1543,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 54,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 54,
+          "high": 54,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "7",
+          "median": 24,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 24,
+          "high": 24,
+          "newestSale": null
         }
       ],
       "population": {
@@ -4751,7 +5429,7 @@
       "prices": {
         "raw": 48.63,
         "psa10": 97.5,
-        "bgsBlack": null
+        "bgsBlack": 635
       },
       "sources": {
         "tcgplayerMarket": 48.16,
@@ -4761,7 +5439,8 @@
         "psa10Sales": 8,
         "psa10WindowDays": 30,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -4917,6 +5596,50 @@
             "date": "2026-10-04",
             "usd": 70
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 635,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 635,
+          "high": 635,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "10",
+          "median": 127,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 127,
+          "high": 127,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 59,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 59,
+          "high": 59,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 96,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 96,
+          "high": 96,
+          "newestSale": null
         }
       ],
       "population": {
@@ -4942,7 +5665,7 @@
       "prices": {
         "raw": 546.18,
         "psa10": 1150,
-        "bgsBlack": null
+        "bgsBlack": 9565
       },
       "sources": {
         "tcgplayerMarket": 564.86,
@@ -4952,7 +5675,8 @@
         "psa10Sales": 11,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -5234,6 +5958,28 @@
             "date": "2025-08-25",
             "usd": 410
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 9565,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 9565,
+          "high": 9565,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 678,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 678,
+          "high": 678,
+          "newestSale": null
         }
       ],
       "population": {
@@ -5259,7 +6005,7 @@
       "prices": {
         "raw": 472.56,
         "psa10": 999.99,
-        "bgsBlack": null
+        "bgsBlack": 11000
       },
       "sources": {
         "tcgplayerMarket": 475.62,
@@ -5269,7 +6015,8 @@
         "psa10Sales": 29,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -5565,6 +6312,39 @@
             "date": "2026-05-12",
             "usd": 700
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 11000,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 11000,
+          "high": 11000,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 600,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 600,
+          "high": 600,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "7",
+          "median": 347,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 347,
+          "high": 347,
+          "newestSale": null
         }
       ],
       "population": {
@@ -5590,7 +6370,7 @@
       "prices": {
         "raw": 25.81,
         "psa10": 177.5,
-        "bgsBlack": null
+        "bgsBlack": 1105
       },
       "sources": {
         "tcgplayerMarket": 25.67,
@@ -5600,7 +6380,8 @@
         "psa10Sales": 2,
         "psa10WindowDays": 1095,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -5644,6 +6425,72 @@
             "date": "2026-11-24",
             "usd": 150
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 1105,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 1105,
+          "high": 1105,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "Pristine 10",
+          "median": 77,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 77,
+          "high": 77,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "10",
+          "median": 221,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 221,
+          "high": 221,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "10",
+          "median": 43,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 43,
+          "high": 43,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 102,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 102,
+          "high": 102,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 30,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 30,
+          "high": 30,
+          "newestSale": null
         }
       ],
       "population": {
@@ -5669,7 +6516,7 @@
       "prices": {
         "raw": 93.47,
         "psa10": 580,
-        "bgsBlack": null
+        "bgsBlack": 3550
       },
       "sources": {
         "tcgplayerMarket": 93.32,
@@ -5679,7 +6526,8 @@
         "psa10Sales": 7,
         "psa10WindowDays": 30,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -5793,6 +6641,50 @@
             "date": "2026-12-10",
             "usd": 1301
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 3550,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 3550,
+          "high": 3550,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "10",
+          "median": 710,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 710,
+          "high": 710,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 328,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 328,
+          "high": 328,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "8",
+          "median": 89.99,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 89.99,
+          "high": 89.99,
+          "newestSale": null
         }
       ],
       "population": {
@@ -5818,7 +6710,7 @@
       "prices": {
         "raw": 28.38,
         "psa10": 218.75,
-        "bgsBlack": null
+        "bgsBlack": 1420
       },
       "sources": {
         "tcgplayerMarket": 28.76,
@@ -5828,7 +6720,8 @@
         "psa10Sales": 4,
         "psa10WindowDays": 90,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -5858,6 +6751,83 @@
             "date": "2026-12-07",
             "usd": 143.45
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 1420,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 1420,
+          "high": 1420,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "Pristine 10",
+          "median": 10,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 10,
+          "high": 10,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "10",
+          "median": 284,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 284,
+          "high": 284,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "10",
+          "median": 5.56,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 5.56,
+          "high": 5.56,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 131,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 131,
+          "high": 131,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 44,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 44,
+          "high": 44,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "9",
+          "median": 40.34,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 40.34,
+          "high": 40.34,
+          "newestSale": null
         }
       ],
       "population": {
@@ -5883,7 +6853,7 @@
       "prices": {
         "raw": 245.01,
         "psa10": 1037.5,
-        "bgsBlack": null
+        "bgsBlack": 7625
       },
       "sources": {
         "tcgplayerMarket": 235.01,
@@ -5893,7 +6863,8 @@
         "psa10Sales": 48,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -6049,6 +7020,39 @@
             "date": "2026-12-14",
             "usd": 325
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 7625,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 7625,
+          "high": 7625,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 587,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 587,
+          "high": 587,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 358,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 358,
+          "high": 358,
+          "newestSale": null
         }
       ],
       "population": {
@@ -6074,7 +7078,7 @@
       "prices": {
         "raw": 16.11,
         "psa10": 107.5,
-        "bgsBlack": null
+        "bgsBlack": 700
       },
       "sources": {
         "tcgplayerMarket": 15.54,
@@ -6084,7 +7088,8 @@
         "psa10Sales": 1,
         "psa10WindowDays": 1095,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -6114,6 +7119,72 @@
             "date": "2026-12-17",
             "usd": 15.5
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 700,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 700,
+          "high": 700,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "Pristine 10",
+          "median": 49,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 49,
+          "high": 49,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "10",
+          "median": 140,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 140,
+          "high": 140,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "10",
+          "median": 27,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 27,
+          "high": 27,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 65,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 65,
+          "high": 65,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 17,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 17,
+          "high": 17,
+          "newestSale": null
         }
       ],
       "population": {
@@ -6139,7 +7210,7 @@
       "prices": {
         "raw": 25.74,
         "psa10": 231.5,
-        "bgsBlack": null
+        "bgsBlack": 2070
       },
       "sources": {
         "tcgplayerMarket": 25.48,
@@ -6149,7 +7220,8 @@
         "psa10Sales": 3,
         "psa10WindowDays": 90,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -6165,6 +7237,83 @@
             "date": "2026-12-19",
             "usd": 231.5
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 2070,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 2070,
+          "high": 2070,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "Pristine 10",
+          "median": 39,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 39,
+          "high": 39,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "10",
+          "median": 414,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 414,
+          "high": 414,
+          "newestSale": null
+        },
+        {
+          "grader": "CGC",
+          "grade": "10",
+          "median": 21.76,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 21.76,
+          "high": 21.76,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 191,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 191,
+          "high": 191,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 58,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 58,
+          "high": 58,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "9",
+          "median": 52.52,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 52.52,
+          "high": 52.52,
+          "newestSale": null
         }
       ],
       "population": {
@@ -6190,7 +7339,7 @@
       "prices": {
         "raw": 174.65,
         "psa10": 8000,
-        "bgsBlack": null
+        "bgsBlack": 60125
       },
       "sources": {
         "tcgplayerMarket": 164.3,
@@ -6200,7 +7349,8 @@
         "psa10Sales": 27,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -6342,6 +7492,39 @@
             "date": "2026-12-17",
             "usd": 3260
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 60125,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 60125,
+          "high": 60125,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "10",
+          "median": 12025,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 12025,
+          "high": 12025,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 5550,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 5550,
+          "high": 5550,
+          "newestSale": null
         }
       ],
       "population": {
@@ -6367,7 +7550,7 @@
       "prices": {
         "raw": 21.16,
         "psa10": 71.99,
-        "bgsBlack": null
+        "bgsBlack": 305
       },
       "sources": {
         "tcgplayerMarket": 20.84,
@@ -6377,7 +7560,8 @@
         "psa10Sales": 15,
         "psa10WindowDays": 90,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -6519,6 +7703,39 @@
             "date": "2026-03-25",
             "usd": 25
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 305,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 305,
+          "high": 305,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 39,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 39,
+          "high": 39,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "8",
+          "median": 19.27,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 19.27,
+          "high": 19.27,
+          "newestSale": null
         }
       ],
       "population": {
@@ -6544,7 +7761,7 @@
       "prices": {
         "raw": 144.82,
         "psa10": 325,
-        "bgsBlack": null
+        "bgsBlack": 6500
       },
       "sources": {
         "tcgplayerMarket": 139.76,
@@ -6554,7 +7771,8 @@
         "psa10Sales": 9,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -6836,6 +8054,28 @@
             "date": "2025-12-08",
             "usd": 350
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 6500,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 6500,
+          "high": 6500,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "7",
+          "median": 103,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 103,
+          "high": 103,
+          "newestSale": null
         }
       ],
       "population": {
@@ -6861,7 +8101,7 @@
       "prices": {
         "raw": 50.46,
         "psa10": 149.99,
-        "bgsBlack": null
+        "bgsBlack": 1682
       },
       "sources": {
         "tcgplayerMarket": 49.92,
@@ -6871,7 +8111,8 @@
         "psa10Sales": 13,
         "psa10WindowDays": 30,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -7111,6 +8352,39 @@
             "date": "2026-11-29",
             "usd": 59.99
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 1682,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 1682,
+          "high": 1682,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 92,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 92,
+          "high": 92,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "8",
+          "median": 50,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 50,
+          "high": 50,
+          "newestSale": null
         }
       ],
       "population": {
@@ -7136,7 +8410,7 @@
       "prices": {
         "raw": 20.27,
         "psa10": 69.87,
-        "bgsBlack": null
+        "bgsBlack": 574
       },
       "sources": {
         "tcgplayerMarket": 20.12,
@@ -7146,7 +8420,8 @@
         "psa10Sales": 8,
         "psa10WindowDays": 30,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -7288,6 +8563,50 @@
             "date": "2026-11-24",
             "usd": 89.99
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 574,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 574,
+          "high": 574,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 44,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 44,
+          "high": 44,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 28,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 28,
+          "high": 28,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "8",
+          "median": 23.02,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 23.02,
+          "high": 23.02,
+          "newestSale": null
         }
       ],
       "population": {
@@ -7313,7 +8632,7 @@
       "prices": {
         "raw": 60.14,
         "psa10": 147.5,
-        "bgsBlack": null
+        "bgsBlack": 953
       },
       "sources": {
         "tcgplayerMarket": 58.47,
@@ -7323,7 +8642,8 @@
         "psa10Sales": 5,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -7521,6 +8841,50 @@
             "date": "2026-11-02",
             "usd": 65
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 953,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 953,
+          "high": 953,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 94,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 94,
+          "high": 94,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "8",
+          "median": 66.69,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 66.69,
+          "high": 66.69,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "7",
+          "median": 59,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 59,
+          "high": 59,
+          "newestSale": null
         }
       ],
       "population": {
@@ -7546,7 +8910,7 @@
       "prices": {
         "raw": 13,
         "psa10": 63,
-        "bgsBlack": null
+        "bgsBlack": 500
       },
       "sources": {
         "tcgplayerMarket": 12.13,
@@ -7556,7 +8920,8 @@
         "psa10Sales": 9,
         "psa10WindowDays": 30,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -7740,6 +9105,28 @@
             "date": "2026-09-22",
             "usd": 5
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 500,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 500,
+          "high": 500,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 38,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 38,
+          "high": 38,
+          "newestSale": null
         }
       ],
       "population": {
@@ -7765,7 +9152,7 @@
       "prices": {
         "raw": 34.44,
         "psa10": 90,
-        "bgsBlack": null
+        "bgsBlack": 605
       },
       "sources": {
         "tcgplayerMarket": 32.82,
@@ -7775,7 +9162,8 @@
         "psa10Sales": 6,
         "psa10WindowDays": 30,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -7987,6 +9375,50 @@
             "date": "2026-09-19",
             "usd": 42
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 605,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 605,
+          "high": 605,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 56,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 56,
+          "high": 56,
+          "newestSale": null
+        },
+        {
+          "grader": "BGS",
+          "grade": "9.5",
+          "median": 51.11,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 51.11,
+          "high": 51.11,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "7",
+          "median": 31,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 31,
+          "high": 31,
+          "newestSale": null
         }
       ],
       "population": {
@@ -8012,7 +9444,7 @@
       "prices": {
         "raw": 481.53,
         "psa10": 1032.5,
-        "bgsBlack": null
+        "bgsBlack": 11500
       },
       "sources": {
         "tcgplayerMarket": 488.06,
@@ -8022,7 +9454,8 @@
         "psa10Sales": 14,
         "psa10WindowDays": 14,
         "bgsBlackSales": null,
-        "bgsBlackBasis": null
+        "bgsBlackBasis": "pricecharting",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -8234,6 +9667,39 @@
             "date": "2026-11-16",
             "usd": 450
           }
+        },
+        {
+          "grader": "BGS",
+          "grade": "Black Label",
+          "median": 11500,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 11500,
+          "high": 11500,
+          "newestSale": null
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 690,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 690,
+          "high": 690,
+          "newestSale": null
+        },
+        {
+          "grader": "PSA",
+          "grade": "7",
+          "median": 336,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 336,
+          "high": 336,
+          "newestSale": null
         }
       ],
       "population": {
@@ -8269,7 +9735,8 @@
         "psa10Sales": 32,
         "psa10WindowDays": 14,
         "bgsBlackSales": 2,
-        "bgsBlackBasis": "last"
+        "bgsBlackBasis": "last",
+        "gradedSource": "pricecharting"
       },
       "grades": [
         {
@@ -8593,6 +10060,17 @@
             "date": "2026-05-10",
             "usd": 375
           }
+        },
+        {
+          "grader": "SGC",
+          "grade": "10",
+          "median": 495,
+          "sales": null,
+          "windowDays": null,
+          "basis": "pricecharting",
+          "low": 495,
+          "high": 495,
+          "newestSale": null
         }
       ],
       "population": {

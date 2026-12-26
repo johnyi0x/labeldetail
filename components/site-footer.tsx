@@ -6,21 +6,8 @@ export async function SiteFooter() {
 
   return (
     <footer className="site-footer">
-      <p>
-        Raw prices blend TCGplayer market and recent raw sold medians. PSA 10 and BGS Black Label
-        are completed-sale medians. Updated {formatDate(snapshot.generatedAt)}.
-      </p>
-      <p>
-        <a href="https://www.pokeinvest.io" target="_blank" rel="noreferrer">
-          Prices by PokeInvest
-        </a>
-        {" · "}
-        <a href="https://www.pricecharting.com" target="_blank" rel="noreferrer">
-          RGB graded fallback by PriceCharting
-        </a>
-        {" · "}
-        Card images from TCGdex and TCGplayer. Pokémon card art belongs to The Pokémon Company.
-      </p>
+      <p>Updated {formatDate(snapshot.generatedAt)}</p>
+      <p>Pokémon card images and names belong to The Pokémon Company.</p>
     </footer>
   );
 }

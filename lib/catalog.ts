@@ -13,13 +13,18 @@ export function getLocalSnapshot(): Snapshot {
   return localSnapshot;
 }
 
+function snapshotTime(snapshot: Snapshot): number {
+  return Date.parse(snapshot.generatedAt) || 0;
+}
+
 async function loadSnapshot(): Promise<Snapshot> {
   if (!getNeonUrl()) return localSnapshot;
 
   try {
     await ensureNeonReady(localSnapshot);
     const remote = await readNeonSnapshot();
-    return remote ?? localSnapshot;
+    if (!remote) return localSnapshot;
+    return snapshotTime(remote) >= snapshotTime(localSnapshot) ? remote : localSnapshot;
   } catch (error) {
     console.error("Neon snapshot read failed, using local snapshot.", error);
     return localSnapshot;

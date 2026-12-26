@@ -9,6 +9,7 @@
     "lint": "eslint",
     "refresh": "node scripts/refresh-snapshot.mjs",
     "fill-missing": "node scripts/refresh-snapshot.mjs --fill-missing",
+    "fill-gaps": "node scripts/refresh-snapshot.mjs --fill-gaps",
     "seed-neon": "node scripts/seed-neon.mjs"
   },
   "dependencies": {
