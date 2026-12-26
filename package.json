@@ -6,10 +6,15 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "lint": "eslint"
+    "lint": "eslint",
+    "refresh": "node scripts/refresh-snapshot.mjs",
+    "fill-missing": "node scripts/refresh-snapshot.mjs --fill-missing",
+    "seed-neon": "node scripts/seed-neon.mjs"
   },
   "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
     "next": "16.5.3",
+    "next-themes": "^0.4.6",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },

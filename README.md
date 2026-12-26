@@ -1,36 +1,44 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# LabelDetail
 
-## Getting Started
+Graded-card price dashboard for labeldetail.com.
 
-First, run the development server:
+## Local
 
 ```bash
+cd C:\Users\oldca\Downloads\labeldetail\webapp
+npm install
+npm run refresh
+npm run fill-missing
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+Without `neon_url`, the site reads `data/snapshot.json`. Set pages have a screenshot board at `/sets/30th-celebration/board`.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## Neon
 
-## Learn More
+Create a Neon database, then set this environment variable:
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+neon_url=postgresql://USER:PASSWORD@ep-example-pooler.region.aws.neon.tech/neondb?sslmode=require
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+Use the **pooled** connection string. In the Neon Connect modal, turn **Connection pooling ON**. The hostname should include `-pooler`.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+The website reads `neon_url` on the server. If the table is empty, it seeds itself from `data/snapshot.json`. You can also seed manually:
 
-## Deploy on Vercel
+```bash
+npm run seed-neon
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+If Neon is unreachable, the site falls back to the local snapshot so pages still load.
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+## Vercel
+
+1. Import `johnyi0x/labeldetail`.
+2. Framework: Next.js. Root directory: leave as the repo root.
+3. Add environment variable `neon_url` with the pooled Neon URL.
+4. Deploy.
+
+`npm run refresh` rebuilds `data/snapshot.json`. After a refresh, run `npm run seed-neon` so Neon gets the new prices.
